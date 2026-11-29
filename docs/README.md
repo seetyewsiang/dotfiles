@@ -31,9 +31,9 @@ How each one is configured, and why.
 
 | Command-line tools | Apps |
 | --- | --- |
-| [Homebrew](tools/homebrew.md): the Brewfile and how it's installed | [Ghostty](apps/ghostty.md): font, cursor, theme |
-| [zsh](tools/zsh.md): `.zprofile` and `.zshrc` | [Scroll Reverser](apps/scroll-reverser.md): scroll direction |
-| [Git](tools/git.md): `.gitconfig`, commit template, gitignore | [Visual Studio Code](apps/vscode.md): the Open in VS Code Quick Action |
-| [GitHub CLI](tools/gh.md): `gh` settings and login | |
+| [Homebrew](tools/homebrew.md): the Brewfile and how it's installed | [Finder](apps/finder.md): the New File Quick Action |
+| [zsh](tools/zsh.md): `.zprofile` and `.zshrc` | [Ghostty](apps/ghostty.md): font, cursor, theme |
+| [Git](tools/git.md): `.gitconfig`, commit template, gitignore | [Scroll Reverser](apps/scroll-reverser.md): scroll direction |
+| [GitHub CLI](tools/gh.md): `gh` settings and login | [Visual Studio Code](apps/vscode.md): the Open in VS Code Quick Action |
 | [mise](tools/mise.md): node, python, shdoc | |
 | [Claude Code](tools/claude-code.md): settings, plugins, commit skill | |

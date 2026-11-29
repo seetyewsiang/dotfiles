@@ -2,6 +2,7 @@
 
 The editor (`cask "visual-studio-code"`). Its own settings aren't managed
 here. What is managed is an **Open in VS Code** Finder Quick Action.
+(The **New File** Quick Action is on the [Finder](finder.md) page.)
 
 | File | Source in this repo |
 | --- | --- |

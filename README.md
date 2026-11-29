@@ -2,7 +2,7 @@
 
 My macOS setup (Apple Silicon and Intel), managed with
 [chezmoi](https://www.chezmoi.io/): shell config (zsh), Git, the GitHub CLI,
-mise, Claude Code settings, a Finder Quick Action, macOS app settings, and
+mise, Claude Code settings, Finder Quick Actions, macOS app settings, and
 every app in the [Brewfile](home/dot_Brewfile).
 
 ## Install
